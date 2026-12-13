@@ -1,0 +1,56 @@
+[
+  {
+    "id": "1781198006792",
+    "date": "2026-06-11T17:13:26.793Z",
+    "user": "admin",
+    "role": "admin",
+    "action": "BACKUP",
+    "module": "SYSTEM",
+    "details": "Export backup: OH-TECH-ERP-BACKUP-2026-06-11.json"
+  },
+  {
+    "id": "1781198018004",
+    "date": "2026-06-11T17:13:38.004Z",
+    "user": "admin",
+    "role": "admin",
+    "action": "BACKUP",
+    "module": "SYSTEM",
+    "details": "Export backup: OH-TECH-ERP-BACKUP-2026-06-11.json"
+  },
+  {
+    "id": "1781207641545",
+    "date": "2026-06-11T19:54:01.545Z",
+    "user": "admin",
+    "role": "admin",
+    "action": "DUPLICATE",
+    "module": "INVOICE",
+    "details": "Copie facture: FAC-2026-1781207641540"
+  },
+  {
+    "id": "1781208799678",
+    "date": "2026-06-11T20:13:19.678Z",
+    "user": "admin",
+    "role": "admin",
+    "action": "SAVE",
+    "module": "SUPPLIER",
+    "details": "Fournisseur: ماك تاك"
+  },
+  {
+    "id": "1781208808086",
+    "date": "2026-06-11T20:13:28.086Z",
+    "user": "admin",
+    "role": "admin",
+    "action": "CREATE",
+    "module": "PURCHASE",
+    "details": "Bon achat: PO-2026-1781208808084 | Total: 0"
+  },
+  {
+    "id": "1781226324756",
+    "date": "2026-06-12T01:05:24.756Z",
+    "user": "admin",
+    "role": "admin",
+    "action": "DUPLICATE",
+    "module": "INVOICE",
+    "details": "Copie facture: FAC-2026-1781226324751"
+  }
+]

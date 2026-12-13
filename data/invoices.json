@@ -1,0 +1,154 @@
+[
+  {
+    "id": "1781119005350",
+    "invoice_num": "FAC-2026-1781119005352",
+    "invoice_date": "2026-06-10",
+    "customer_id": 0,
+    "customer_name": "نقدي",
+    "lines": [
+      {
+        "product_id": "",
+        "product_ref": "",
+        "description": "",
+        "qty": 1,
+        "unit_price": 0,
+        "total": 0
+      },
+      {
+        "product_id": "",
+        "product_ref": "",
+        "description": "",
+        "qty": 1,
+        "unit_price": 0,
+        "total": 0
+      }
+    ],
+    "total_ht": 0,
+    "tva_rate": 19,
+    "tva": 0,
+    "stamp": 0,
+    "total_ttc": 0,
+    "paid": 0,
+    "status": "unpaid"
+  },
+  {
+    "id": "1781119029878",
+    "invoice_num": "FAC-2026-1781119029878",
+    "invoice_date": "2026-06-10",
+    "customer_id": 0,
+    "customer_name": "نقدي",
+    "lines": [
+      {
+        "product_id": "",
+        "product_ref": "",
+        "description": "",
+        "qty": 1,
+        "unit_price": 0,
+        "total": 0
+      },
+      {
+        "product_id": "",
+        "product_ref": "",
+        "description": "",
+        "qty": 1,
+        "unit_price": 0,
+        "total": 0
+      },
+      {
+        "product_id": "",
+        "product_ref": "",
+        "description": "",
+        "qty": 1,
+        "unit_price": 0,
+        "total": 0
+      },
+      {
+        "product_id": "",
+        "product_ref": "",
+        "description": "",
+        "qty": 1,
+        "unit_price": 0,
+        "total": 0
+      },
+      {
+        "product_id": "",
+        "product_ref": "",
+        "description": "",
+        "qty": 1,
+        "unit_price": 0,
+        "total": 0
+      }
+    ],
+    "total_ht": 0,
+    "tva_rate": 19,
+    "tva": 0,
+    "stamp": 0,
+    "total_ttc": 0,
+    "paid": 0,
+    "status": "unpaid"
+  },
+  {
+    "id": "1781207641540",
+    "invoice_num": "FAC-2026-1781207641540",
+    "invoice_date": "2026-06-11",
+    "customer_id": 0,
+    "customer_name": "نقدي",
+    "lines": [
+      {
+        "product_id": "",
+        "product_ref": "",
+        "description": "",
+        "qty": 1,
+        "unit_price": 0,
+        "total": 0
+      },
+      {
+        "product_id": "",
+        "product_ref": "",
+        "description": "",
+        "qty": 1,
+        "unit_price": 0,
+        "total": 0
+      }
+    ],
+    "total_ht": 0,
+    "tva_rate": 19,
+    "tva": 0,
+    "stamp": 0,
+    "total_ttc": 0,
+    "paid": 0,
+    "status": "unpaid"
+  },
+  {
+    "id": "1781226324751",
+    "invoice_num": "FAC-2026-1781226324751",
+    "invoice_date": "2026-06-12",
+    "customer_id": 0,
+    "customer_name": "نقدي",
+    "lines": [
+      {
+        "product_id": "",
+        "product_ref": "",
+        "description": "",
+        "qty": 1,
+        "unit_price": 0,
+        "total": 0
+      },
+      {
+        "product_id": "",
+        "product_ref": "",
+        "description": "",
+        "qty": 1,
+        "unit_price": 0,
+        "total": 0
+      }
+    ],
+    "total_ht": 0,
+    "tva_rate": 19,
+    "tva": 0,
+    "stamp": 0,
+    "total_ttc": 0,
+    "paid": 0,
+    "status": "unpaid"
+  }
+]

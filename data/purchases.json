@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1781208808084",
+    "num": "PO-2026-1781208808084",
+    "supplier_id": "1781208799676",
+    "supplier_name": "ماك تاك",
+    "date": "2026-06-11",
+    "lines": [
+      {
+        "product_id": "",
+        "product_name": "",
+        "qty": 1,
+        "price": 0
+      }
+    ],
+    "total": 0,
+    "paid": 0,
+    "status": "pending"
+  }
+]

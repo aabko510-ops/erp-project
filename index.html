@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OH TECH ERP</title>
+
+  <link rel="stylesheet" href="assets/css/app.css">
+  <link rel="stylesheet" href="assets/css/tables.css">
+  <link rel="stylesheet" href="assets/css/forms.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+
+  <div class="logo">
+    ⚡ OH TECH ERP
+  </div>
+
+  <button class="nav-group" onclick="toggleMenuGroup('group-dashboard')">
+    📊 لوحة القيادة
+  </button>
+  <div class="nav-subgroup" id="group-dashboard">
+    <button class="nav-item active" data-page="dashboard" onclick="showPage('dashboard')">الرئيسية</button>
+    <button class="nav-item" data-page="search" onclick="showPage('search')">البحث</button>
+    <button class="nav-item" data-page="reports" onclick="showPage('reports')">التقارير</button>
+    <button class="nav-item" data-page="profitloss" onclick="showPage('profitloss')">الأرباح والخسائر</button>
+    <button class="nav-item" data-page="audit" onclick="showPage('audit')">سجل العمليات</button>
+  </div>
+
+  <button class="nav-group" onclick="toggleMenuGroup('group-sales')">
+    💰 المبيعات
+  </button>
+  <div class="nav-subgroup" id="group-sales">
+    <button class="nav-item" data-page="pos" onclick="showPage('pos')">POS</button>
+    <button class="nav-item" data-page="invoices" onclick="showPage('invoices')">الفواتير</button>
+    <button class="nav-item" data-page="quotes" onclick="showPage('quotes')">عروض الأسعار</button>
+    <button class="nav-item" data-page="deliverynotes" onclick="showPage('deliverynotes')">سندات التسليم</button>
+    <button class="nav-item" data-page="customerorders" onclick="showPage('customerorders')">أوامر العملاء</button>
+    <button class="nav-item" data-page="customers" onclick="showPage('customers')">العملاء</button>
+  </div>
+
+  <button class="nav-group" onclick="toggleMenuGroup('group-purchases')">
+    🛒 المشتريات
+  </button>
+  <div class="nav-subgroup" id="group-purchases">
+    <button class="nav-item" data-page="purchases" onclick="showPage('purchases')">المشتريات</button>
+    <button class="nav-item" data-page="supplierdebts" onclick="showPage('supplierdebts')">ديون الموردين</button>
+    <button class="nav-item" data-page="supplierorders" onclick="showPage('supplierorders')">أوامر الموردين</button>
+  </div>
+
+  <button class="nav-group" onclick="toggleMenuGroup('group-stock')">
+    📦 المخزون والمعدات
+  </button>
+  <div class="nav-subgroup" id="group-stock">
+    <button class="nav-item" data-page="stock" onclick="showPage('stock')">المخزون</button>
+    <button class="nav-item" data-page="services" onclick="showPage('services')">الخدمات</button>
+    <button class="nav-item" data-page="tools" onclick="showPage('tools')">العتاد</button>
+    <button class="nav-item" data-page="documents" onclick="showPage('documents')">الوثائق</button>
+  </div>
+
+  <button class="nav-group" onclick="toggleMenuGroup('group-projects')">
+    🏗 المشاريع
+  </button>
+  <div class="nav-subgroup" id="group-projects">
+    <button class="nav-item" data-page="projects" onclick="showPage('projects')">المشاريع</button>
+    <button class="nav-item" data-page="workorders" onclick="showPage('workorders')">أوامر العمل</button>
+    <button class="nav-item" data-page="tenders" onclick="showPage('tenders')">الصفقات</button>
+  </div>
+
+  <button class="nav-group" onclick="toggleMenuGroup('group-finance')">
+    💵 المالية
+  </button>
+  <div class="nav-subgroup" id="group-finance">
+    <button class="nav-item" data-page="cash" onclick="showPage('cash')">الصندوق</button>
+    <button class="nav-item" data-page="bank" onclick="showPage('bank')">البنك</button>
+    <button class="nav-item" data-page="checks" onclick="showPage('checks')">الشيكات</button>
+    <button class="nav-item" data-page="vouchers" onclick="showPage('vouchers')">السندات</button>
+  </div>
+
+  <button class="nav-group" onclick="toggleMenuGroup('group-hr')">
+    👥 الموارد البشرية
+   </button>
+  <div class="nav-subgroup" id="group-hr">
+    <button class="nav-item" data-page="employees" onclick="showPage('employees')">الموظفون</button>
+    <button class="nav-item" data-page="attendance" onclick="showPage('attendance')">الحضور</button>
+    <button class="nav-item" data-page="payroll" onclick="showPage('payroll')">الرواتب</button>
+  </div>
+
+  <button class="nav-group" onclick="toggleMenuGroup('group-crm')">
+    📈 CRM
+  </button>
+  <div class="nav-subgroup" id="group-crm">
+    <button class="nav-item" data-page="crm" onclick="showPage('crm')">CRM</button>
+  </div>
+
+  <button class="nav-group" onclick="toggleMenuGroup('group-admin')">
+    ⚙️ الإدارة
+  </button>
+  <div class="nav-subgroup" id="group-admin">
+    <button class="nav-item" data-page="users" onclick="showPage('users')">المستخدمون</button>
+    <button class="nav-item" data-page="backup" onclick="showPage('backup')">النسخ الاحتياطي</button>
+    <button class="nav-item" data-page="csvexport" onclick="showPage('csvexport')">تصدير Excel</button>
+    <button class="nav-item" data-page="settings" onclick="showPage('settings')">الإعدادات</button>
+    <button class="nav-item" data-page="companies" onclick="showPage('companies')"> السجلات التجارية</button>
+    <button class="nav-item" data-page="change-password" onclick="showPage('change-password')">تغيير كلمة المرور</button>
+    <button class="nav-item" data-page="about" onclick="showPage('about')">حول النظام</button></div>
+
+    <button class="nav-item" onclick="lockApp()">قفل</button>
+    <button class="nav-item" onclick="logout()">خروج</button>
+
+</nav>
+
+<main class="main">
+ <div id="app"></div>
+</main>
+
+<script src="js/state.js"></script>
+
+<script src="js/utils/helpers.js"></script>
+<script src="js/utils/modals.js"></script>
+<script src="js/utils/print-helpers.js"></script>
+
+<script src="js/api/settings.api.js"></script>
+<script src="js/api/products.api.js"></script>
+<script src="js/api/stock.api.js"></script>
+<script src="js/api/customers.api.js"></script>
+<script src="js/api/invoices.api.js"></script>
+<script src="js/api/projects.api.js"></script>
+<script src="js/api/cash.api.js"></script>
+<script src="js/api/bank.api.js"></script>
+<script src="js/api/employees.api.js"></script>
+<script src="js/api/attendance.api.js"></script>
+<script src="js/api/payroll.api.js"></script>
+<script src="js/api/quotes.api.js"></script>
+<script src="js/api/workorders.api.js"></script>
+<script src="js/api/services.api.js"></script>
+<script src="js/api/tools.api.js"></script>
+<script src="js/api/documents.api.js"></script>
+<script src="js/api/tenders.api.js"></script>
+<script src="js/api/crm.api.js"></script>
+
+<script src="js/modules/dashboard.js"></script>
+<script src="js/modules/crm.js"></script>
+<script src="js/modules/reports.js"></script>
+<script src="js/modules/employees.js"></script>
+<script src="js/modules/attendance.js"></script>
+<script src="js/modules/payroll.js"></script>
+<script src="js/modules/stock.js"></script>
+<script src="js/modules/purchases.js"></script>
+<script src="js/modules/customers.js"></script>
+<script src="js/modules/invoices.js"></script>
+<script src="js/modules/projects.js"></script>
+<script src="js/modules/quotes.js"></script>
+<script src="js/modules/cash.js"></script>
+<script src="js/modules/workorders.js"></script>
+<script src="js/modules/services.js"></script>
+<script src="js/modules/tools.js"></script>
+<script src="js/modules/documents.js"></script>
+<script src="js/modules/tenders.js"></script>
+<script src="js/modules/bank.js"></script>
+<script src="js/modules/vouchers.js"></script>
+<script src="js/modules/backup.js"></script>
+<script src="js/modules/settings.js"></script>
+<script src="js/modules/import.js"></script>
+<script src="js/modules/about.js"></script>
+<script src="js/modules/search.js"></script>
+<script src="js/modules/login.js"></script>
+<script src="js/modules/pos.js"></script>
+<script src="js/modules/supplierdebts.js"></script>
+<script src="js/modules/profitloss.js"></script>
+<script src="js/modules/checks.js"></script>
+<script src="js/modules/deliverynotes.js"></script>
+<script src="js/modules/customerorders.js"></script>
+<script src="js/modules/supplierorders.js"></script>
+<script src="js/modules/audit.js"></script>
+<script src="js/modules/csvexport.js"></script>
+<script src="js/modules/companies.js"></script>
+
+<script src="js/router.js"></script>
+<script src="js/app.js"></script>
+
+</body> 
+</html>

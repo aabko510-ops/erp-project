@@ -1,0 +1,25 @@
+[
+  {
+    "id": "1781208586916",
+    "quote_num": "DEV-2026-1781208586916",
+    "quote_date": "2026-06-11",
+    "validity": "15 jours",
+    "customer_id": 0,
+    "customer_name": "زبون نقدي",
+    "lines": [
+      {
+        "product_id": "",
+        "description": "",
+        "qty": 1,
+        "unit_price": 0,
+        "total": 0
+      }
+    ],
+    "total_ht": 0,
+    "tva_rate": 19,
+    "tva": 0,
+    "stamp": 0,
+    "total_ttc": 0,
+    "status": "draft"
+  }
+]
